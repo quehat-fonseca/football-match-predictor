@@ -21,13 +21,18 @@ The initial version focuses exclusively on **Europe's Top 5 domestic leagues** (
 2. Create and activate a virtual environment:
    ```bash
    python -m venv .venv
+   ````
+   
+      #### Windows (PowerShell):
+   ````bash
+   .venv\Scripts\Activate.ps1\
+   ````
 
-   # Windows (PowerShell):
-   .venv\Scripts\Activate.ps1
-
-   # Mac / Linux:
+      #### Mac / Linux:
+   ````bash
    source .venv/bin/activate
+   ````
 
-3. Install the dependencies:
+4. Install the dependencies:
     ````bash
     pip install -r requirements.txt
