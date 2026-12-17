@@ -14,7 +14,12 @@ SEASONS = [f"{x}{x + 1}" for x in range(15, 27)]
 
 CORE_COLUMNS = ["Div","Date","HomeTeam","AwayTeam","FTHG","FTAG","FTR","HTHG","HTAG",
                 "HTR","HS","AS","HST","AST","HF","AF","HC","AC","HY","AY","HR","AR"]
+
 ODDS_COLUMNS = ["B365H", "B365D", "B365A", "AvgH", "AvgD", "AvgA"]
+
 LEGACY_ODDS_MAPPING = {"BbAvH" : "AvgH", "BbAvD" : "AvgD", "BbAvA" : "AvgA"}
+
+INT_COLS = ["FTHG", "FTAG", "HTHG", "HTAG", "HS", "AS", "HST", "AST", 
+            "HF", "AF", "HC", "AC", "HY", "AY", "HR", "AR"]
 
 ALL_COLUMNS = CORE_COLUMNS + ODDS_COLUMNS
